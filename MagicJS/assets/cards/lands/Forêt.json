@@ -1,0 +1,7 @@
+{
+  "id": 1,
+  "nom": "Forêt",
+  "trigger": "generate 1 mana",
+  "cmc": 0,
+  "value_land": "1"
+}

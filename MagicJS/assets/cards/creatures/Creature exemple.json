@@ -1,0 +1,9 @@
+{
+  "id":5,
+  "nom": "Creature exemple",
+  "etb": true,
+  "trigger": true,
+  "power": 3,
+  "toughness": 3,
+  "cmc": 4
+}
